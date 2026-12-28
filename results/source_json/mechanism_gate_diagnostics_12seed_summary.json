@@ -1,0 +1,442 @@
+{
+  "variant": "scsib_std_static_prior",
+  "seeds": [
+    20261123,
+    20261124,
+    20261125,
+    20261126,
+    20261127,
+    20261128,
+    20261129,
+    20261130,
+    20261131,
+    20261132,
+    20261133,
+    20261134
+  ],
+  "n": 12,
+  "per_seed": [
+    {
+      "seed": 20261123,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.30607096672368544,
+        "prior_uncertain_fraction": 0.30607096672368544,
+        "posterior_expected_retention": 0.3000000266668697,
+        "prior_expected_retention": 0.3000000266668697,
+        "posterior_threshold_retention": 0.29216776027654606,
+        "prior_threshold_retention": 0.29216776027654606,
+        "posterior_entropy_nats": 0.17253496622045836,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9298951489229997,
+        "hard_sample_prior_agreement": 0.9298951489229997,
+        "hard_sample_retention": 0.2999821439540635
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.21063633683708408,
+        "posterior_mask_change": 0.21063633683708408,
+        "prior_probability_abs_difference": 0.20670471412520255,
+        "posterior_probability_abs_difference": 0.20670471412520255,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261124,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.29198399488814175,
+        "prior_uncertain_fraction": 0.29198399488814175,
+        "posterior_expected_retention": 0.3000000291503966,
+        "prior_expected_retention": 0.3000000291503966,
+        "posterior_threshold_retention": 0.2934359358623624,
+        "prior_threshold_retention": 0.2934359358623624,
+        "posterior_entropy_nats": 0.16508852046293518,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9331689953493575,
+        "hard_sample_prior_agreement": 0.9331689953493575,
+        "hard_sample_retention": 0.30000114631062996
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.20088184432637307,
+        "posterior_mask_change": 0.20088184432637307,
+        "prior_probability_abs_difference": 0.19723026077913983,
+        "posterior_probability_abs_difference": 0.19723026077913983,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261125,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.2874324024499704,
+        "prior_uncertain_fraction": 0.2874324024499704,
+        "posterior_expected_retention": 0.30000002806385356,
+        "prior_expected_retention": 0.30000002806385356,
+        "posterior_threshold_retention": 0.29340570078541833,
+        "prior_threshold_retention": 0.29340570078541833,
+        "posterior_entropy_nats": 0.16313401004299521,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9340426487227281,
+        "hard_sample_prior_agreement": 0.9340426487227281,
+        "hard_sample_retention": 0.3000156222260557
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.20146574989281674,
+        "posterior_mask_change": 0.20146574989281674,
+        "prior_probability_abs_difference": 0.1980171289735584,
+        "posterior_probability_abs_difference": 0.1980171289735584,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261126,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.2933460786007345,
+        "prior_uncertain_fraction": 0.2933460786007345,
+        "posterior_expected_retention": 0.30000003039216,
+        "prior_expected_retention": 0.30000003039216,
+        "posterior_threshold_retention": 0.2930149994790554,
+        "prior_threshold_retention": 0.2930149994790554,
+        "posterior_entropy_nats": 0.16600353418228528,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9328963679339116,
+        "hard_sample_prior_agreement": 0.9328963679339116,
+        "hard_sample_retention": 0.299960486125201
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.20647238241007893,
+        "posterior_mask_change": 0.20647238241007893,
+        "prior_probability_abs_difference": 0.20291720699238522,
+        "posterior_probability_abs_difference": 0.20291720699238522,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261127,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.30048328281069797,
+        "prior_uncertain_fraction": 0.30048328281069797,
+        "posterior_expected_retention": 0.3000000308578213,
+        "prior_expected_retention": 0.3000000308578213,
+        "posterior_threshold_retention": 0.29275908491884667,
+        "prior_threshold_retention": 0.29275908491884667,
+        "posterior_entropy_nats": 0.16964353946968913,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9309361426470181,
+        "hard_sample_prior_agreement": 0.9309361426470181,
+        "hard_sample_retention": 0.29999096841008094
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.20714374467410068,
+        "posterior_mask_change": 0.20714374467410068,
+        "prior_probability_abs_difference": 0.2029497459610944,
+        "posterior_probability_abs_difference": 0.2029497459610944,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261128,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.3038196819834411,
+        "prior_uncertain_fraction": 0.3038196819834411,
+        "posterior_expected_retention": 0.30000003039216,
+        "prior_expected_retention": 0.30000003039216,
+        "posterior_threshold_retention": 0.29263367131352425,
+        "prior_threshold_retention": 0.29263367131352425,
+        "posterior_entropy_nats": 0.17133017582818866,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.930391977269513,
+        "hard_sample_prior_agreement": 0.930391977269513,
+        "hard_sample_retention": 0.2999975320417434
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.20564876052160416,
+        "posterior_mask_change": 0.20564876052160416,
+        "prior_probability_abs_difference": 0.20166585069670473,
+        "posterior_probability_abs_difference": 0.20166585069670473,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261129,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.28700689878314734,
+        "prior_uncertain_fraction": 0.28700689878314734,
+        "posterior_expected_retention": 0.30000002883995575,
+        "prior_expected_retention": 0.30000002883995575,
+        "posterior_threshold_retention": 0.29389205062761903,
+        "prior_threshold_retention": 0.29389205062761903,
+        "posterior_entropy_nats": 0.1626520186352233,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9341352846628675,
+        "hard_sample_prior_agreement": 0.9341352846628675,
+        "hard_sample_retention": 0.3000088056238989
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.20372913036775844,
+        "posterior_mask_change": 0.20372913036775844,
+        "prior_probability_abs_difference": 0.19993705911341533,
+        "posterior_probability_abs_difference": 0.19993705911341533,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261130,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.29657236975617707,
+        "prior_uncertain_fraction": 0.29657236975617707,
+        "posterior_expected_retention": 0.3000000274429719,
+        "prior_expected_retention": 0.3000000274429719,
+        "posterior_threshold_retention": 0.29259001354997355,
+        "prior_threshold_retention": 0.29259001354997355,
+        "posterior_entropy_nats": 0.16772668451691666,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9320621736502895,
+        "hard_sample_prior_agreement": 0.9320621736502895,
+        "hard_sample_retention": 0.2999969255373192
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.20009351561787309,
+        "posterior_mask_change": 0.20009351561787309,
+        "prior_probability_abs_difference": 0.1964978072592007,
+        "posterior_probability_abs_difference": 0.1964978072592007,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261131,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.2865865759861966,
+        "prior_uncertain_fraction": 0.2865865759861966,
+        "posterior_expected_retention": 0.3000000262012084,
+        "prior_expected_retention": 0.3000000262012084,
+        "posterior_threshold_retention": 0.2937159144009153,
+        "prior_threshold_retention": 0.2937159144009153,
+        "posterior_entropy_nats": 0.16266221087425947,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9341590973393371,
+        "hard_sample_prior_agreement": 0.9341590973393371,
+        "hard_sample_retention": 0.29997199490511167
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.2017662340314478,
+        "posterior_mask_change": 0.2017662340314478,
+        "prior_probability_abs_difference": 0.1978993717460863,
+        "posterior_probability_abs_difference": 0.1978993717460863,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261132,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.3035812866097937,
+        "prior_uncertain_fraction": 0.3035812866097937,
+        "posterior_expected_retention": 0.3000000299264987,
+        "prior_expected_retention": 0.3000000299264987,
+        "posterior_threshold_retention": 0.29311893818279106,
+        "prior_threshold_retention": 0.29311893818279106,
+        "posterior_entropy_nats": 0.17117074861501655,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9304935435842102,
+        "hard_sample_prior_agreement": 0.9304935435842102,
+        "hard_sample_retention": 0.2999846573220566
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.19885681849974457,
+        "posterior_mask_change": 0.19885681849974457,
+        "prior_probability_abs_difference": 0.19462709617550655,
+        "posterior_probability_abs_difference": 0.19462709617550655,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261133,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.3034785735265662,
+        "prior_uncertain_fraction": 0.3034785735265662,
+        "posterior_expected_retention": 0.3000000294608374,
+        "prior_expected_retention": 0.3000000294608374,
+        "posterior_threshold_retention": 0.2918927255086601,
+        "prior_threshold_retention": 0.2918927255086601,
+        "posterior_entropy_nats": 0.1712056479882449,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9306869741218785,
+        "hard_sample_prior_agreement": 0.9306869741218785,
+        "hard_sample_retention": 0.3000041668419726
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.1990598318397358,
+        "posterior_mask_change": 0.1990598318397358,
+        "prior_probability_abs_difference": 0.19507034106921123,
+        "posterior_probability_abs_difference": 0.19507034106921123,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    },
+    {
+      "seed": 20261134,
+      "aggregate": {
+        "kl_posterior_prior": 0.0,
+        "mean_abs_probability_difference": 0.0,
+        "mask_agreement": 1.0,
+        "mask_change_fraction": 0.0,
+        "posterior_uncertain_fraction": 0.3010377794659386,
+        "prior_uncertain_fraction": 0.3010377794659386,
+        "posterior_expected_retention": 0.30000002883995575,
+        "prior_expected_retention": 0.30000002883995575,
+        "posterior_threshold_retention": 0.2923284010030329,
+        "prior_threshold_retention": 0.2923284010030329,
+        "posterior_entropy_nats": 0.1698426288397362,
+        "energy_scale": 0.6681877374649048,
+        "hard_sample_threshold_agreement": 0.9312313231251513,
+        "hard_sample_prior_agreement": 0.9312313231251513,
+        "hard_sample_retention": 0.29999826761195436
+      },
+      "cross_batch_gate_change": {
+        "prior_mask_change": 0.19561779851554542,
+        "posterior_mask_change": 0.19561779851554542,
+        "prior_probability_abs_difference": 0.19137285709861787,
+        "posterior_probability_abs_difference": 0.19137285709861787,
+        "transitions": 186
+      },
+      "context_prior_sensitive": true
+    }
+  ],
+  "aggregate_mean_sd": {
+    "kl_posterior_prior": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 12
+    },
+    "mask_agreement": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "n": 12
+    },
+    "posterior_uncertain_fraction": {
+      "mean": 0.2967833242987076,
+      "sd": 0.00726438385598362,
+      "n": 12
+    },
+    "prior_uncertain_fraction": {
+      "mean": 0.2967833242987076,
+      "sd": 0.00726438385598362,
+      "n": 12
+    },
+    "posterior_threshold_retention": {
+      "mean": 0.2929129329923954,
+      "sd": 0.000626416569664783,
+      "n": 12
+    },
+    "prior_threshold_retention": {
+      "mean": 0.2929129329923954,
+      "sd": 0.000626416569664783,
+      "n": 12
+    },
+    "posterior_entropy_nats": {
+      "mean": 0.16774955713966241,
+      "sd": 0.0037005860086961,
+      "n": 12
+    },
+    "hard_sample_threshold_agreement": {
+      "mean": 0.9320083064441052,
+      "sd": 0.0016039399945669995,
+      "n": 12
+    },
+    "hard_sample_prior_agreement": {
+      "mean": 0.9320083064441052,
+      "sd": 0.0016039399945669995,
+      "n": 12
+    },
+    "hard_sample_retention": {
+      "mean": 0.29999272640917396,
+      "sd": 1.5682618592385597e-05,
+      "n": 12
+    }
+  },
+  "cross_batch_gate_change_mean_sd": {
+    "prior_mask_change": {
+      "mean": 0.2026143456278469,
+      "sd": 0.004235162605897893,
+      "n": 12
+    },
+    "posterior_mask_change": {
+      "mean": 0.2026143456278469,
+      "sd": 0.004235162605897893,
+      "n": 12
+    },
+    "prior_probability_abs_difference": {
+      "mean": 0.1987407866658436,
+      "sd": 0.004283099388144516,
+      "n": 12
+    },
+    "posterior_probability_abs_difference": {
+      "mean": 0.1987407866658436,
+      "sd": 0.004283099388144516,
+      "n": 12
+    }
+  },
+  "cross_seed_prior_uncertainty_profile_correlation": {
+    "mean": 0.9125416835584725,
+    "min": 0.806354992759878,
+    "n_pairs": 66
+  },
+  "cross_seed_posterior_entropy_profile_correlation": {
+    "mean": 0.914517450521869,
+    "min": 0.8125142852940201,
+    "n_pairs": 66
+  },
+  "note": "Context prior stability is assessed by cross-seed profiles of gate behavior; raw masks are not part of this aggregate.",
+  "test_2023_used": false
+}

@@ -1,0 +1,10 @@
+variant,context,training_gate,deployment,parameters
+A1 top-k (final),lift+prior,"Bernoulli, q=p",top-k,45.7M
+A1 expected,lift+prior,"Bernoulli, q=p",expected,45.7M
+STE top-k,lift+prior,"hard top-k, STE",top-k,45.7M
+Soft top-k,lift+prior,expected q,top-k,45.7M
+No-context A1,lift only,"Bernoulli, q=p",top-k,45.7M
+Full SC-SIB,lift+prior,"Bernoulli, energy q",top-k,45.7M
+Matched full-gate FNO,none,all gates,all gates,45.7M
+Standard FNO,lift only,none,all modes,42.5M complex (85.0M real)
+Attention U-Net,lift only,none,deterministic,39.9M

@@ -1,0 +1,8 @@
+diagnostic,mean,sd
+gate entropy (nats),0.167750,0.003701
+uncertain fraction,0.296783,0.007264
+thresholded retention,0.292913,0.000626
+hard-sample retention,0.299993,0.000016
+hard-sample/threshold mask agreement,0.932008,0.001604
+batch-to-batch prior-mask change,0.202614,0.004235
+batch-to-batch prior probability change,0.198741,0.004283

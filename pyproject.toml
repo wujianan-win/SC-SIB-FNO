@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scsib-fno"
+version = "0.1.0"
+description = "Stochastic context-conditioned spectral information bottleneck for budgeted neural operators"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = [
+  "numpy>=1.24,<3",
+  "scipy>=1.10,<2",
+  "matplotlib>=3.7,<4",
+  "earthaccess>=0.16,<1",
+  "pydap>=3.5,<4",
+  "harmony-py>=1.2,<2",
+  "xarray>=2024.1",
+  "h5netcdf>=1.3",
+  "h5py>=3.10",
+  "torch>=2.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+scsibfno = "scsibfno.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scsibfno*"]
+
+[tool.setuptools.package-data]
+scsibfno = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

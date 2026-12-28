@@ -1,0 +1,12 @@
+item,setting
+training,2017-01-01 to 2021-12-31
+validation and ablation,2022
+excluded,2023
+retrospective evaluation,2024
+held-out test,2025
+main seeds,20261123-20261127 (five seeds)
+causal 2022 analysis,ten seeds; conditional extension to twelve
+autoregressive rollout,"eight recursive steps, 3/6/12/24 h"
+2022 rollout,"364 daily initializations, twelve seeds"
+2024 rollout,"365 daily initializations, five seeds"
+statistics,paired t intervals and Holm-adjusted p-values

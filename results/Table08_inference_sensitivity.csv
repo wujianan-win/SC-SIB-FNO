@@ -1,0 +1,7 @@
+strategy,setting,nrmse_mean,nrmse_sd
+deterministic top-k,0.2,0.073862,0.000466
+deterministic top-k,0.3,0.073014,0.000418
+deterministic top-k,0.4,0.073115,0.000461
+expected gate,0.1,0.072950,0.000428
+expected gate,0.2,0.072939,0.000440
+expected gate,0.4,0.073110,0.000479

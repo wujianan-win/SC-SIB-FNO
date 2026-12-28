@@ -1,0 +1,6 @@
+contrast,mean_difference,ci95_low,ci95_high,n
+ste_minus_a1_topk,0.00016556,0.00002963,0.00030149,12
+ste_minus_a1_expected,0.00017311,0.00004486,0.00030136,12
+soft_topk_minus_a1_topk,0.00030584,0.00010373,0.00050794,12
+soft_expected_minus_a1_expected,0.00030600,0.00009280,0.00051920,12
+a1_expected_minus_a1_topk,-0.00000755,-0.00002273,0.00000763,12
